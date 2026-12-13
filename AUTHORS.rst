@@ -46,7 +46,6 @@ at the NASA Ames Research Center in Moffett Field, CA.
 - Jay Laura (USGS)
 - Shashank Bhushan (University of Washington)
 - Garion Milazzo
-- `Johnny Kao <https://github.com/Johnny-Kao>`_
 
 Acknowledgments
 ---------------
